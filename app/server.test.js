@@ -4,4 +4,5 @@ const { message } = require("./server");
 
 test("응답이 약속한 문구로 시작한다", () => {
   assert.match(message(), /^cicd-lab .+ .+$/);
+  assert.match(message(), /^hello .+ .+$/);
 });
